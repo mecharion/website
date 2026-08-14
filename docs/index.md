@@ -4,6 +4,9 @@ layout: home
 hero:
   name: Mecharion
   text: 应用生命周期管理工具
+  image:
+    src: /logo.svg
+    alt: Mecharion
   tagline: 离线优先。用 Go 编写，CLI 与可视化界面双入口，管理 Linux 环境下组件的打包、部署、配置、升级、状态监控与运维全过程。
   actions:
     - theme: brand

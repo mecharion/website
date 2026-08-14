@@ -10,9 +10,14 @@ export default defineConfig({
   title: 'Mecharion',
   description: '应用生命周期管理工具——离线优先，CLI 与 Web UI 双界面',
 
-  head: [['link', { rel: 'icon', href: '/favicon.svg' }]],
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    ['link', { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' }],
+  ],
 
   themeConfig: {
+    logo: '/logo.svg',
+
     nav: [
       { text: '首页', link: '/' },
       { text: '文档', link: '/guide/', activeMatch: '^/guide/' },
